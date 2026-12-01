@@ -163,6 +163,10 @@ def project(item):
 def main_sections(data):
     profile = data["profile"]
     bio = "".join(f"<p>{rich_text(p, profile)}</p>" for p in data["about"])
+    about = f'<div class="bio">{bio}</div>'
+    if data.get("research_keywords"):
+        keywords = "".join(f"<li>{html(term)}</li>" for term in data["research_keywords"])
+        about += f'<ul class="research-keywords" aria-label="Research interests">{keywords}</ul>'
     news_items = "".join(
         f'<li><time class="news-date" datetime="{html(n["date"])}">{month_label(n["date"], True)}</time>'
         f'<span class="news-text">{rich_text(n["text"], profile)}</span></li>'
@@ -172,7 +176,7 @@ def main_sections(data):
     projects = "\n".join(project(p) for p in data["projects"])
     research = f'''<h3 class="subheading preprints-heading">Preprints</h3>
         {papers}
-        <h3 class="subheading projects-heading">Work in Progress</h3>
+        <h3 class="subheading projects-heading">Ongoing Research</h3>
         <ul class="projects">{projects}</ul>'''
     awards = "".join(
         f'<li><span>{html(a["name"])}</span><time datetime="{html(a["year"])}">{html(a["year"])}</time></li>'
@@ -183,7 +187,7 @@ def main_sections(data):
         detail = f'<span class="interest-detail">{html(item["detail"])}</span>' if item.get("detail") else ""
         interests.append(f'<li>{icon(item["icon"])}<span><strong>{html(item["name"])}</strong>{detail}</span></li>')
     return "\n      ".join([
-        section("about", "About Me", f'<div class="bio">{bio}</div>'),
+        section("about", "About Me", about),
         section("news", "News", f'<ul class="news-list">{news_items}</ul>'),
         section("research", "Research", research),
         section("honors", "Honors &amp; Awards", f'<ul class="awards">{awards}</ul>'),

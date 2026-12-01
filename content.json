@@ -3,7 +3,7 @@
     "name": "Fengxu Yang",
     "chinese_name": "杨风序",
     "initials": "FY",
-    "degree": "B.Eng. Undergraduate",
+    "degree": "Undergraduate Student",
     "major": "Computer Science and Technology",
     "college": "Guohao College",
     "college_url": "https://ghc.tongji.edu.cn/",
@@ -27,6 +27,12 @@
   "about": [
     "I’m an undergraduate studying {major} at {college}, {university}. I expect to receive my B.Eng. in {graduation_year}. Since {advised_since}, I’ve been advised by {advisor} at the {institute}.",
     "I’m interested in artificial intelligence, especially **AI agents** and **multi-agent systems**, and in questions at the **intersection of AI and economics**. Outside of research, I enjoy music, sports, and travel."
+  ],
+  "research_keywords": [
+    "Artificial Intelligence",
+    "AI Agents",
+    "Multi-Agent Systems",
+    "AI & Economics"
   ],
   "news": [
     {

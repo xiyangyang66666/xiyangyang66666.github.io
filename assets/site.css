@@ -151,6 +151,15 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .bio a, .news-text a { text-decoration: none; font-weight: 560; }
 .bio a:hover, .news-text a:hover { text-decoration: underline; }
 .bio strong, .authors strong { color: var(--heading); font-weight: 650; }
+.research-keywords {
+  display: flex; flex-wrap: wrap; gap: .4rem .5rem;
+  margin: .95rem 0 0; padding: 0; list-style: none;
+}
+.research-keywords li {
+  padding: .16rem .59rem; border-radius: 3px;
+  background: var(--tint); color: var(--link);
+  font-size: .89rem; font-weight: 600;
+}
 .news-list li { display: flex; gap: 1rem; align-items: baseline; }
 .news-list li + li { margin-top: .65rem; }
 .news-date {
