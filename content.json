@@ -1,0 +1,77 @@
+{
+  "profile": {
+    "name": "Fengxu Yang",
+    "chinese_name": "杨风序",
+    "initials": "FY",
+    "degree": "B.Eng. Undergraduate",
+    "major": "Computer Science and Technology",
+    "college": "Guohao College",
+    "college_url": "https://ghc.tongji.edu.cn/",
+    "university": "Tongji University",
+    "university_url": "https://en.tongji.edu.cn/",
+    "start_year": 2024,
+    "graduation_year": 2028,
+    "advisor": "Prof. Minghui Liwang",
+    "advisor_url": "https://faculty.tongji.edu.cn/liwangminghui/en/index.htm",
+    "advised_since": "September 2025",
+    "institute": "Shanghai Research Institute for Intelligent Autonomous Systems (SRIAS)",
+    "institute_url": "https://srias.tongji.edu.cn/",
+    "email": "2451368@tongji.edu.cn",
+    "github": "https://github.com/xiyangyang66666",
+    "site_url": "https://xiyangyang66666.github.io/",
+    "portrait": "assets/portrait.webp",
+    "original_photo": "assets/portrait-original.jpg",
+    "photo_alt": "Fengxu Yang playing guitar on stage"
+  },
+  "description": "Academic homepage of Fengxu Yang, a computer science undergraduate at Tongji University interested in AI agents, multi-agent systems, and the intersection of AI and economics.",
+  "about": [
+    "I’m an undergraduate studying {major} at {college}, {university}. I expect to receive my B.Eng. in {graduation_year}. Since {advised_since}, I’ve been advised by {advisor} at the {institute}.",
+    "I’m interested in artificial intelligence, especially **AI agents** and **multi-agent systems**, and in questions at the **intersection of AI and economics**. Outside of research, I enjoy music, sports, and travel."
+  ],
+  "news": [
+    {
+      "date": "2026-11",
+      "text": "Our paper [JABER](https://arxiv.org/abs/2611.02892) is now available on arXiv!"
+    }
+  ],
+  "preprints": [
+    {
+      "title": "JABER: Sequential Quality Control for Human-AI Data Annotation under Shared Bias",
+      "date": "2026-11",
+      "authors": ["Fengxu Yang", "Minghui Liwang", "Yang Lu", "Bo Han", "Xianbin Wang", "Seyyedali Hosseinalipour"],
+      "identifier": "arXiv:2611.02892",
+      "thumbnail": "assets/jaber-page.webp",
+      "status": "Submitted to IEEE Transactions on Knowledge and Data Engineering (TKDE)",
+      "description": "People and AI systems can agree on the same wrong label. JABER accounts for shared bias when deciding whether to accept a label or seek more evidence with a limited budget.",
+      "links": [
+        {"label": "arXiv", "url": "https://arxiv.org/abs/2611.02892", "icon": "external"},
+        {"label": "PDF", "url": "https://arxiv.org/pdf/2611.02892", "icon": "file"}
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "SC-CE",
+      "title": "Shared Budgets, Sharp Limits: Computing and Learning High-Welfare Correlated Equilibria",
+      "description": "How can agents compute and learn high-welfare correlated equilibria when they share a limited budget?",
+      "areas": ["Game Theory", "Multi-Agent Systems"]
+    },
+    {
+      "name": "LIFELINE",
+      "title": "LIFELINE: Token Futures for Agentic AI",
+      "description": "Exploring how forward contracts can allocate AI inference capacity as collaborating agents’ resource needs change.",
+      "areas": ["AI Agents", "Token Futures", "AI Economics"]
+    }
+  ],
+  "awards": [
+    {"name": "Third-Class Scholarship, Tongji University", "year": 2026},
+    {"name": "Second Prize, Chinese Mathematics Competition (CMC), Shanghai Division", "year": 2025},
+    {"name": "Second-Class Scholarship, Tongji University", "year": 2025}
+  ],
+  "interests": [
+    {"name": "Music", "icon": "music", "detail": "Guitar, keyboard, and piano"},
+    {"name": "Sports", "icon": "basketball", "detail": "Basketball, football, and table tennis"},
+    {"name": "Travel", "icon": "globe"}
+  ],
+  "copyright_year": 2026
+}
